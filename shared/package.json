@@ -1,0 +1,10 @@
+{
+  "name": "barberpro-shared",
+  "version": "1.0.0",
+  "description": "BarberPro Shared Types",
+  "main": "index.ts",
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  }
+}
